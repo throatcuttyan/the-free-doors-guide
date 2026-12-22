@@ -1,5 +1,7 @@
 # The Free Doors: How Regular People Run Real Quantum Tests and Real AI — No Degree, No Money
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25544522.svg)](https://doi.org/10.5281/zenodo.25544522)
+
 **Published by Shane Jay, MIT license**
 
 ---
